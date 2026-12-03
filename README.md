@@ -17,8 +17,8 @@ finite portfolio MDP with 10 binomial stocks.
 Requires Python 3.10 or later.
 
 ```bash
-git clone <https://github.com/chuisinyinggg-blip/MH6832-assignment-1_csy.git>
-cd <MH6832-assignment-1_csy>
+git clone https://github.com/chuisinyinggg-blip/MH6832-assignment-1_csy.git
+cd MH6832-assignment-1_csy
 pip install -r requirements.txt
 ```
 
