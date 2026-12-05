@@ -25,10 +25,10 @@ pip install -r requirements.txt
 ## How to run
 
 ```bash
-python market.py      # prints the market design and sanity checks
-python task1_vi.py    # -> figures/fig1_value_iteration.png/.pdf, results/task1_vi.npz (~1 s)
-python task2_pi.py    # -> figures/fig2_policy_iteration.png/.pdf, results/table1.tex, results/task2_pi.npz (~1 s)
-python task3_mc.py    # -> figures/fig3_mc_gap.png/.pdf, results/table2.tex (~4 min)
+python3 market.py      # prints the market design and sanity checks
+python3 task1_vi.py    # -> figures/fig1_value_iteration.png/.pdf, results/task1_vi.npz (~1 s)
+python3 task2_pi.py    # -> figures/fig2_policy_iteration.png/.pdf, results/table1.tex, results/task2_pi.npz (~1 s)
+python3 task3_mc.py    # -> figures/fig3_mc_gap.png/.pdf, results/table2.tex (~4 min)
 ```
 
 Seeds are fixed in each script, so re-running reproduces the reported results.
