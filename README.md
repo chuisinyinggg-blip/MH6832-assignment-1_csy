@@ -19,7 +19,7 @@ Requires Python 3.10 or later.
 ```bash
 git clone https://github.com/chuisinyinggg-blip/MH6832-assignment-1_csy.git
 cd MH6832-assignment-1_csy
-pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 ```
 
 ## How to run
